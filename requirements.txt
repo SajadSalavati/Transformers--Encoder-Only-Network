@@ -1,0 +1,9 @@
+# Runtime dependencies for the Transformer encoder-only forecaster.
+# Freeze exact versions for a reproducible environment with:
+#   pip freeze > requirements.lock.txt
+numpy>=1.21
+pandas>=1.3
+openpyxl>=3.0
+scikit-learn>=1.0
+torch>=1.10
+matplotlib>=3.4
